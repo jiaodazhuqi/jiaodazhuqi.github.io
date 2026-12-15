@@ -6,6 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
+{::nomarkdown}
 <!doctype html>
 <html lang="en">
 <head>
@@ -124,3 +125,5 @@ modal.onclick=e=>{if(e.target===modal)modal.close()};
 </html>
 
 
+
+{:/nomarkdown}
